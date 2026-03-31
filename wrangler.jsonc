@@ -1,0 +1,8 @@
+{
+  "name": "feedback-lens",
+  "main": "src/index.js",
+  "compatibility_date": "2026-03-10",
+  "ai": {
+    "binding": "AI"
+  }
+}
